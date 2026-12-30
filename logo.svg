@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" fill="none">
+  <defs>
+    <radialGradient id="ambient-glow">
+      <stop offset="0" stop-color="#b7854d" stop-opacity=".18"></stop>
+      <stop offset=".65" stop-color="#9a6d42" stop-opacity=".055"></stop>
+      <stop offset="1" stop-color="#9a6d42" stop-opacity="0"></stop>
+    </radialGradient>
+
+    <linearGradient id="sun-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dbb37f" stop-opacity=".85"></stop>
+      <stop offset="1" stop-color="#966337" stop-opacity=".4"></stop>
+    </linearGradient>
+
+    <linearGradient id="anvil-face" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#45423a"></stop>
+      <stop offset=".42" stop-color="#302f2a"></stop>
+      <stop offset="1" stop-color="#222522"></stop>
+    </linearGradient>
+
+    <linearGradient id="anvil-top" x1="0" y1="0" x2="1" y2=".7">
+      <stop stop-color="#a38660"></stop>
+      <stop offset=".45" stop-color="#61533f"></stop>
+      <stop offset="1" stop-color="#89704f"></stop>
+    </linearGradient>
+
+    <linearGradient id="anvil-horn" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#b2956c"></stop>
+      <stop offset=".38" stop-color="#756146"></stop>
+      <stop offset="1" stop-color="#302e27"></stop>
+    </linearGradient>
+
+    <pattern id="engrave-light" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+      <path d="M0 0V5" stroke="#e9c494" stroke-width=".7" opacity=".65"></path>
+    </pattern>
+
+    <pattern id="engrave-dark" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+      <path d="M0 0V4" stroke="#131712" stroke-width="1.1" opacity=".85"></path>
+    </pattern>
+
+    <pattern id="horizontal-lines" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0H5" stroke="#181b19" stroke-width="2.2"></path>
+    </pattern>
+
+    <pattern id="fine-grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" stroke="#c29a6a" stroke-width=".5" opacity=".3"></path>
+    </pattern>
+
+    <clipPath id="outer-disc">
+      <circle cx="310" cy="273" r="224"></circle>
+    </clipPath>
+
+    <clipPath id="front-clip">
+      <path d="M220 216H535V249L468 259C423 267 394 288 394 319C394 347 419 368 464 385L487 393V411H194V392L221 380C262 362 281 342 281 318C281 294 264 280 220 270Z"></path>
+    </clipPath>
+
+    <symbol id="spark" viewBox="0 0 24 24">
+      <path d="M12 0C13.3 8.1 15.9 10.7 24 12C15.9 13.3 13.3 15.9 12 24C10.7 15.9 8.1 13.3 0 12C8.1 10.7 10.7 8.1 12 0Z"></path>
+    </symbol>
+  </defs>
+
+  <circle cx="310" cy="273" r="273" fill="url(#ambient-glow)"></circle>
+
+  
+  <g clip-path="url(#outer-disc)">
+    <rect x="60" y="20" width="500" height="500" fill="url(#fine-grid)" opacity=".65"></rect>
+  </g>
+
+  <g stroke="#c49a6c">
+    <circle cx="310" cy="273" r="239" opacity=".24" stroke-width=".8"></circle>
+    <circle cx="310" cy="273" r="224" opacity=".48" stroke-width=".8"></circle>
+    <circle cx="310" cy="273" r="216" pathLength="360" stroke-dasharray=".16 1.84" stroke-width="5" opacity=".53"></circle>
+    <circle cx="310" cy="273" r="188" opacity=".2" stroke-width=".8"></circle>
+    <circle cx="310" cy="273" r="169" opacity=".23" stroke-width=".8"></circle>
+
+    <path d="M310 15V532M47 273H573" stroke-dasharray="3 7" stroke-width=".7" opacity=".5"></path>
+    <path d="M141 104L479 442M141 442L479 104" stroke-dasharray="2 8" stroke-width=".7" opacity=".34"></path>
+
+    <path d="M71 273H54M549 273H566M310 34V18M310 512V529" stroke-width="1.1" opacity=".8"></path>
+
+    <path d="M91 179A239 239 0 0 1 218 52M405 54A239 239 0 0 1 532 184M530 367A239 239 0 0 1 409 490M211 490A239 239 0 0 1 90 367" stroke-width="1.4" opacity=".5"></path>
+  </g>
+
+  
+  <circle cx="310" cy="228" r="120" fill="url(#sun-fill)"></circle>
+  <circle cx="310" cy="228" r="120" fill="url(#horizontal-lines)" opacity=".96"></circle>
+  <circle cx="310" cy="228" r="120" stroke="#ddb681" stroke-width=".75" opacity=".65"></circle>
+
+  <g stroke="#deb782" stroke-width=".85" opacity=".8">
+    <path d="M310 98V71"></path>
+    <path d="M283 101L278 79"></path>
+    <path d="M257 110L247 87"></path>
+    <path d="M233 124L218 103"></path>
+    <path d="M212 142L194 124"></path>
+    <path d="M195 164L175 151"></path>
+    <path d="M337 101L342 79"></path>
+    <path d="M363 110L373 87"></path>
+    <path d="M387 124L402 103"></path>
+    <path d="M408 142L426 124"></path>
+    <path d="M425 164L445 151"></path>
+  </g>
+
+  
+  <g stroke="#c59a6b" opacity=".48" stroke-width=".75">
+    <path d="M105 429H515"></path>
+    <path d="M142 436H477"></path>
+    <path d="M170 443H452"></path>
+    <path d="M201 450H422"></path>
+    <path d="M241 457H381"></path>
+    <path d="M277 464H343"></path>
+  </g>
+
+  
+  <g transform="rotate(-3 310 300)" stroke-linejoin="round">
+
+    
+    <path d="M166 180L220 216V270C264 280 281 294 281 318C281 342 262 362 221 380L194 392V411L141 377V357L167 346C209 327 226 309 226 284C226 262 209 245 166 234Z" fill="#24251f" stroke="#b28c60" stroke-width="1.2"></path>
+    <path d="M166 180L220 216V270C264 280 281 294 281 318C281 342 262 362 221 380L194 392V411L141 377V357L167 346C209 327 226 309 226 284C226 262 209 245 166 234Z" fill="url(#engrave-dark)"></path>
+
+    
+    <path d="M45 217C88 215 126 193 166 188L220 223V270C158 264 94 256 45 217Z" fill="url(#anvil-horn)" stroke="#dfbb8b" stroke-width="1.4"></path>
+    <path d="M45 217C109 224 173 214 220 223V270C158 264 94 256 45 217Z" fill="url(#engrave-dark)" opacity=".6"></path>
+
+    <g stroke="#dbb98a" stroke-width=".8" opacity=".72">
+      <path d="M48 217C101 226 164 214 220 223"></path>
+      <path d="M54 222C107 233 166 224 220 229"></path>
+      <path d="M65 229C118 239 167 234 220 237"></path>
+      <path d="M80 237C128 245 173 243 220 245"></path>
+      <path d="M103 246C144 252 181 252 220 253"></path>
+      <path d="M135 255C162 260 193 261 220 262"></path>
+      <path d="M64 215C105 210 143 198 174 194"></path>
+      <path d="M76 216C119 212 155 205 185 202"></path>
+      <path d="M103 217C145 214 175 213 204 215"></path>
+    </g>
+
+    
+    <path d="M166 180H481L535 216H220Z" fill="url(#anvil-top)" stroke="#e6c397" stroke-width="1.5"></path>
+    <path d="M166 180H481L535 216H220Z" fill="url(#engrave-light)" opacity=".7"></path>
+
+    <g stroke="#e6c397" stroke-width=".7" opacity=".72">
+      <path d="M184 185H478L518 211H222Z"></path>
+      <path d="M213 197H482"></path>
+      <path d="M261 205H424"></path>
+    </g>
+
+    
+    <path d="M433 189H456L469 198H446Z" fill="#211f19" stroke="#d4af7f" stroke-width="1.1"></path>
+    <ellipse cx="411" cy="195" rx="7" ry="3.5" transform="rotate(8 411 195)" fill="#25231d" stroke="#d4af7f" stroke-width=".9"></ellipse>
+
+    
+    <path d="M220 216H535V249L468 259C423 267 394 288 394 319C394 347 419 368 464 385L487 393V411H194V392L221 380C262 362 281 342 281 318C281 294 264 280 220 270Z" fill="url(#anvil-face)" stroke="#d5ad7a" stroke-width="1.4"></path>
+
+    <g clip-path="url(#front-clip)">
+      <rect x="180" y="215" width="370" height="200" fill="url(#engrave-light)" opacity=".42"></rect>
+
+      <path d="M212 237H551V265L456 280C387 291 370 318 395 365L445 402H375L355 342L358 293L429 245H212Z" fill="url(#engrave-dark)" opacity=".62"></path>
+
+      <path d="M212 261C273 275 306 296 296 335C287 370 253 386 207 402H176V278Z" fill="url(#engrave-dark)" opacity=".85"></path>
+
+      <path d="M214 236H539M214 240H539M214 244H539" stroke="#b69266" stroke-width=".7" opacity=".65"></path>
+
+      <g stroke="#b69266" stroke-width=".8" opacity=".75">
+        <path d="M227 263C276 277 291 294 291 319C291 347 269 367 228 386"></path>
+        <path d="M233 258C284 272 300 293 300 319C300 350 277 371 241 387"></path>
+        <path d="M241 253C294 268 309 291 309 319C309 351 286 375 253 389"></path>
+        <path d="M473 252C419 260 385 285 385 319C385 350 410 374 451 389"></path>
+        <path d="M452 249C402 260 376 285 376 319C376 352 401 376 439 391"></path>
+        <path d="M432 248C392 262 367 286 367 319C367 355 392 378 425 392"></path>
+      </g>
+    </g>
+
+    
+    <path d="M220 216H535M220 221H535M224 248H520" stroke="#e5c194" stroke-width="1.1"></path>
+
+    
+    <g transform="translate(338 313)" stroke="#caa06d" opacity=".85">
+      <path d="M0-24L19 0 0 24-19 0Z" stroke-width="1"></path>
+      <path d="M0-16L12 0 0 16-12 0Z" stroke-width=".7"></path>
+      <path d="M0-10C1-2 2-1 9 0 2 1 1 2 0 10-1 2-2 1-9 0-2-1-1-2 0-10Z" fill="#caa06d" stroke="none"></path>
+    </g>
+
+    
+    <path d="M194 392H487V411H194Z" fill="#3b352a" stroke="#d5ad7a" stroke-width="1.2"></path>
+    <path d="M194 392H487V411H194Z" fill="url(#engrave-light)" opacity=".6"></path>
+    <path d="M194 392L141 357V377L194 411Z" fill="#26271f" stroke="#b28c60" stroke-width="1.2"></path>
+    <path d="M194 392L141 357V377L194 411Z" fill="url(#engrave-dark)"></path>
+    <path d="M194 397H487M194 406H487M146 365L190 394" stroke="#dab383" stroke-width=".8" opacity=".75"></path>
+  </g>
+
+  
+  <g fill="#dfb783">
+    <use href="#spark" x="126" y="133" width="29" height="29"></use>
+    <use href="#spark" x="465" y="106" width="37" height="37"></use>
+    <use href="#spark" x="497" y="145" width="14" height="14"></use>
+    <use href="#spark" x="137" y="293" width="16" height="16"></use>
+    <use href="#spark" x="489" y="319" width="23" height="23"></use>
+  </g>
+
+  <g fill="#cba271">
+    <circle cx="170" cy="134" r="1.7"></circle>
+    <circle cx="459" cy="155" r="1.8"></circle>
+    <circle cx="118" cy="310" r="1.5"></circle>
+    <circle cx="485" cy="307" r="1.5"></circle>
+    <circle cx="149" cy="113" r="1.3"></circle>
+  </g>
+
+  
+  <g fill="#191b1a" stroke="#bd9466" stroke-width="1">
+    <path d="M310 25L315 34 310 43 305 34Z"></path>
+    <path d="M310 503L315 512 310 521 305 512Z"></path>
+    <path d="M62 273L71 268 80 273 71 278Z"></path>
+    <path d="M540 273L549 268 558 273 549 278Z"></path>
+  </g>
+</svg>
