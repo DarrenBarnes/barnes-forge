@@ -7,7 +7,7 @@
   <meta name="description" content="Barnes Forge partners with creators to develop, launch and grow digital products that deliver genuine value to their audiences.">
   <title>Barnes Forge: Creator Growth Partnerships</title>
 
-  <link rel="icon" type="image/svg" href="logo.svg">
+  <link id="favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3C/svg%3E">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Barnes Forge: Creator Growth Partnerships">
   <meta property="og:description" content="Barnes Forge partners with creators to develop, launch and grow digital products that deliver genuine value to their audiences.">
@@ -2841,6 +2841,19 @@ Book a discovery call
       }, { once: true });
     });
   })();
+
+  (() => {
+  const symbol = document.getElementById('brand-mark');
+  const iconLink = document.getElementById('favicon');
+  if (!symbol || !iconLink) return;
+
+  const markColor = getComputedStyle(document.documentElement)
+    .getPropertyValue('--bronze').trim() || '#d2a574';
+
+  const svgMarkup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" style="color:${markColor}">${symbol.innerHTML}</svg>`;
+  iconLink.href = `data:image/svg+xml,${encodeURIComponent(svgMarkup)}`;
+})();
+
 </script>
 </body>
 </html>
